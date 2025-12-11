@@ -53,6 +53,7 @@ if (!isset($_SESSION['user'])) {
           class="h-10 md:h-16"
         />
         <p class="text-xl ms-4 text-[#00ff99]">Admin mode</p>
+        <a href="admin.php" class="text-lg px-2">Change</a>
       </div>
 
       <!-- Desktop Nav -->
@@ -302,19 +303,18 @@ if (!isset($_SESSION['user'])) {
 
             <!-- Profile Information -->
             <div class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-6">
-              
               <!-- Left Column -->
               <div class="space-y-4">
                 <div class="flex items-start">
                   <span class="text-[#00ffff] font-bold text-lg min-w-[140px]">Name:</span>
                   <span class="text-white text-lg">Ronald Josiah Cruz</span>
                 </div>
-                
+
                 <div class="flex items-start">
                   <span class="text-[#00ffff] font-bold text-lg min-w-[140px]">Birthday:</span>
                   <span class="text-white text-lg">June 10, 2004</span>
                 </div>
-                
+
                 <div class="flex items-start">
                   <span class="text-[#00ffff] font-bold text-lg min-w-[140px]">Age:</span>
                   <span class="text-white text-lg">21</span>
@@ -521,92 +521,15 @@ if (!isset($_SESSION['user'])) {
           </p>
         </div>
 
-        <!-- Skill groups -->
-        <div class="grid gap-8">
-
-          <!-- Front End -->
-          <div class="mb-6" data-aos="fade-up">
-            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-4">
-              <h3 class="text-2xl md:text-3xl text-white">Front End</h3>
-              <div class="w-full sm:w-60 lg:w-80">
-                <meter 
-                  class="w-full h-5 rounded-lg overflow-hidden"
-                  value="8" min="0" max="10">
-                  8 out of 10
-                </meter>
-                <p class="text-lg md:text-xl text-end text-[#00ff99] font-bold mt-1">80%</p>
-              </div>
-            </div>
-            <div class="flex flex-wrap gap-3">
-              <button class="text-[#00ffff] bg-[#1a1a2e] px-4 md:px-5 py-2 text-sm md:text-base rounded-lg hover:bg-[#00ffff] hover:text-[#1a1a2e] transition transform hover:scale-105">HTML</button>
-              <button class="text-[#00ffff] bg-[#1a1a2e] px-4 md:px-5 py-2 text-sm md:text-base rounded-lg hover:bg-[#00ffff] hover:text-[#1a1a2e] transition transform hover:scale-105">JavaScript</button>
-              <button class="text-[#00ffff] bg-[#1a1a2e] px-4 md:px-5 py-2 text-sm md:text-base rounded-lg hover:bg-[#00ffff] hover:text-[#1a1a2e] transition transform hover:scale-105">TypeScript</button>
-            </div>
-          </div>
-
-          <!-- Styling & Design -->
-          <div class="mb-6" data-aos="fade-up">
-            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-4">
-              <h3 class="text-2xl md:text-3xl text-white">Styling & Design</h3>
-              <div class="w-full sm:w-60 lg:w-80">
-                <meter 
-                  class="w-full h-5 rounded-lg overflow-hidden"
-                  value="9" min="0" max="10">
-                  9 out of 10
-                </meter>
-                <p class="text-lg md:text-xl text-end text-[#00ff99] font-bold mt-1">90%</p>
-              </div>
-            </div>
-            <div class="flex flex-wrap gap-3">
-              <button class="text-[#00ffff] bg-[#1a1a2e] px-4 md:px-5 py-2 text-sm md:text-base rounded-lg hover:bg-[#00ffff] hover:text-[#1a1a2e] transition transform hover:scale-105">CSS</button>
-              <button class="text-[#00ffff] bg-[#1a1a2e] px-4 md:px-5 py-2 text-sm md:text-base rounded-lg hover:bg-[#00ffff] hover:text-[#1a1a2e] transition transform hover:scale-105">Tailwind CSS</button>
-              <button class="text-[#00ffff] bg-[#1a1a2e] px-4 md:px-5 py-2 text-sm md:text-base rounded-lg hover:bg-[#00ffff] hover:text-[#1a1a2e] transition transform hover:scale-105">Bootstrap</button>
-              <button class="text-[#00ffff] bg-[#1a1a2e] px-4 md:px-5 py-2 text-sm md:text-base rounded-lg hover:bg-[#00ffff] hover:text-[#1a1a2e] transition transform hover:scale-105">Canva</button>
-              <button class="text-[#00ffff] bg-[#1a1a2e] px-4 md:px-5 py-2 text-sm md:text-base rounded-lg hover:bg-[#00ffff] hover:text-[#1a1a2e] transition transform hover:scale-105">Figma</button>
-            </div>
-          </div>
-
-          <!-- Back End -->
-          <div class="mb-6" data-aos="fade-up">
-            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-4">
-              <h3 class="text-2xl md:text-3xl text-white">Back End</h3>
-              <div class="w-full sm:w-60 lg:w-80">
-                <meter 
-                  class="w-full h-5 rounded-lg overflow-hidden"
-                  value="7" min="0" max="10">
-                  7 out of 10
-                </meter>
-                <p class="text-lg md:text-xl text-end text-[#00ff99] font-bold mt-1">70%</p>
-              </div>
-            </div>
-            <div class="flex flex-wrap gap-3">
-              <button class="text-[#00ffff] bg-[#1a1a2e] px-4 md:px-5 py-2 text-sm md:text-base rounded-lg hover:bg-[#00ffff] hover:text-[#1a1a2e] transition transform hover:scale-105">PHP</button>
-              <button class="text-[#00ffff] bg-[#1a1a2e] px-4 md:px-5 py-2 text-sm md:text-base rounded-lg hover:bg-[#00ffff] hover:text-[#1a1a2e] transition transform hover:scale-105">MySQL</button>
-              <button class="text-[#00ffff] bg-[#1a1a2e] px-4 md:px-5 py-2 text-sm md:text-base rounded-lg hover:bg-[#00ffff] hover:text-[#1a1a2e] transition transform hover:scale-105">Python</button>
-            </div>
-          </div>
-
-          <!-- Others -->
-          <div class="mb-6" data-aos="fade-up">
-            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-4">
-              <h3 class="text-2xl md:text-3xl text-white">Others</h3>
-              <div class="w-full sm:w-60 lg:w-80">
-                <meter 
-                  class="w-full h-5 rounded-lg overflow-hidden"
-                  value="6" min="0" max="10">
-                  6 out of 10
-                </meter>
-                <p class="text-lg md:text-xl text-end text-[#00ff99] font-bold mt-1">60%</p>
-              </div>
-            </div>
-            <div class="flex flex-wrap gap-3">
-              <button class="text-[#00ffff] bg-[#1a1a2e] px-4 md:px-5 py-2 text-sm md:text-base rounded-lg hover:bg-[#00ffff] hover:text-[#1a1a2e] transition transform hover:scale-105">Git</button>
-              <button class="text-[#00ffff] bg-[#1a1a2e] px-4 md:px-5 py-2 text-sm md:text-base rounded-lg hover:bg-[#00ffff] hover:text-[#1a1a2e] transition transform hover:scale-105">GitHub</button>
-              <button class="text-[#00ffff] bg-[#1a1a2e] px-4 md:px-5 py-2 text-sm md:text-base rounded-lg hover:bg-[#00ffff] hover:text-[#1a1a2e] transition transform hover:scale-105">Linux</button>
-            </div>
-          </div>
-
+        <!-- Add Skill Button (Admin Only) -->
+        <div id="adminSkillControls" class="<?php echo ($_SESSION['user']['role'] === 'admin') ? '' : 'hidden'; ?> mb-8">
+          <button onclick="openAddSkillModal()" class="px-6 py-3 bg-[#00ff99] text-black font-bold rounded-lg hover:bg-[#00e68a] transition">
+            + Add Skill
+          </button>
         </div>
+
+        <!-- Skill groups -->
+        <div class="grid gap-8" id="skillsContainer"></div>
       </div>
     </section>
 
@@ -636,128 +559,14 @@ if (!isset($_SESSION['user'])) {
           </p>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-          <!-- JPMC (Card 1) -->
-          <article data-aos="flip-left" class="bg-[#0b1220] rounded-2xl overflow-hidden shadow-lg border border-[#1f2b33]">
-            <div class="relative">
-              <img src="img/projects/jpmc.jpg" alt="James Polymers screenshot" class="w-full h-48 object-cover">
-            </div>
-
-            <div class="p-5">
-              <div class="flex items-center justify-between gap-4 mb-3">
-                <h3 class="text-xl font-bold text-white">James Polymers Manufacturing Website</h3>
-                <a href="https://jamespolymers.com/index.php" target="_blank" class="inline-flex items-center gap-2 bg-transparent border border-[#00ffff] text-[#00ffff] px-3 py-1 rounded-lg hover:bg-[#00ffff] hover:text-[#0a0f1c] transition">
-                  Live Demo
-                  <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 3h7v7m0 0L10 21l-7-7 11-11z"/></svg>
-                </a>
-              </div>
-
-              <div class="flex flex-wrap gap-2 mb-3">
-                <span class="text-sm px-2 py-1 rounded-md bg-[#122026] text-[#00ffff] border border-[#0b3b35]">HTML</span>
-                <span class="text-sm px-2 py-1 rounded-md bg-[#122026] text-[#00ffff] border border-[#0b3b35]">CSS</span>
-                <span class="text-sm px-2 py-1 rounded-md bg-[#122026] text-[#00ffff] border border-[#0b3b35]">Tailwind</span>
-                <span class="text-sm px-2 py-1 rounded-md bg-[#122026] text-[#00ffff] border border-[#0b3b35]">JavaScript</span>
-                <span class="text-sm px-2 py-1 rounded-md bg-[#122026] text-[#00ffff] border border-[#0b3b35]">PHP</span>
-                <span class="text-sm px-2 py-1 rounded-md bg-[#122026] text-[#00ffff] border border-[#0b3b35]">MySQL</span>
-              </div>
-
-              <p class="text-gray-300 text-sm leading-relaxed mb-4">
-                I helped create the front-end design and layout of the James Polymers Manufacturing Corporation website using HTML, CSS, and JavaScript with backend integration for database features during my OJT. The site showcases products and services with a modern, responsive design.
-              </p>
-            </div>
-          </article>
-
-          <!-- Chick & Twirls (Card 2) -->
-          <article data-aos="flip-left" class="bg-[#0b1220] rounded-2xl overflow-hidden shadow-lg border border-[#1f2b33]">
-            <div class="relative">
-              <img src="img/projects/chickAndTwirls.jpg" alt="Project screenshot" class="w-full h-48 object-cover">
-              <a href="https://github.com/ArjoshCruz/ChickAndTwirl" target="_blank" class="absolute right-3 bottom-3 bg-[#00ff99] text-[#0a0f1c] font-semibold px-3 py-1 rounded-lg shadow hover:scale-105 transition transform">
-                View Source Code
-              </a>
-            </div>
-
-            <div class="p-5">
-              <div class="flex items-center justify-between gap-4 mb-3">
-                <h3 class="text-xl font-bold text-white">Chick & Twirls</h3>
-                <a href="https://arjoshcruz.github.io/ChickAndTwirl/" target="_blank" class="inline-flex items-center gap-2 bg-transparent border border-[#00ff99] text-[#00ff99] px-3 py-1 rounded-lg hover:bg-[#00ff99] hover:text-[#0a0f1c] transition">
-                  Live Demo
-                </a>
-              </div>
-
-              <div class="flex flex-wrap gap-2 mb-3">
-                <span class="text-sm px-2 py-1 rounded-md bg-[#122026] text-[#00ff99] border border-[#0b3b35]">HTML</span>
-                <span class="text-sm px-2 py-1 rounded-md bg-[#122026] text-[#00ff99] border border-[#0b3b35]">CSS</span>
-                <span class="text-sm px-2 py-1 rounded-md bg-[#122026] text-[#00ff99] border border-[#0b3b35]">Tailwind</span>
-                <span class="text-sm px-2 py-1 rounded-md bg-[#122026] text-[#00ff99] border border-[#0b3b35]">JavaScript</span>
-              </div>
-
-              <p class="text-gray-300 text-sm leading-relaxed mb-4">
-                An e-commerce website for a fictional fried chicken restaurant. Features a responsive design, product catalog, shopping cart, and checkout process.
-              </p>
-            </div>
-          </article>
-
-          <!-- Ikayokat Bistro (Card 3) -->
-          <article data-aos="flip-left" class="bg-[#0b1220] rounded-2xl overflow-hidden shadow-lg border border-[#1f2b33]">
-            <div class="relative">
-              <img src="img/projects/ikayokatBistro.jpg" alt="Project screenshot" class="w-full h-48 object-cover">
-              <a href="https://github.com/ArjoshCruz/IkayokatBistro?tab=readme-ov-file" class="absolute right-3 bottom-3 bg-[#00ff99] text-[#0a0f1c] font-semibold px-3 py-1 rounded-lg shadow hover:scale-105 transition transform">
-                View Source Code
-              </a>
-            </div>
-
-            <div class="p-5">
-              <div class="flex items-center justify-between gap-4 mb-3">
-                <h3 class="text-xl font-bold text-white">Ikayokat Bistro</h3>
-                <a href="https://arjoshcruz.github.io/IkayokatBistro/" target="_blank" class="inline-flex items-center gap-2 bg-transparent border border-[#00ff99] text-[#00ff99] px-3 py-1 rounded-lg hover:bg-[#00ff99] hover:text-[#0a0f1c] transition">
-                  Live Demo
-                </a>
-              </div>
-
-              <div class="flex flex-wrap gap-2 mb-3">
-                <span class="text-sm px-2 py-1 rounded-md bg-[#122026] text-[#00ff99] border border-[#0b3b35]">HTML</span>
-                <span class="text-sm px-2 py-1 rounded-md bg-[#122026] text-[#00ff99] border border-[#0b3b35]">CSS</span>
-                <span class="text-sm px-2 py-1 rounded-md bg-[#122026] text-[#00ff99] border border-[#0b3b35]">Tailwind</span>
-                <span class="text-sm px-2 py-1 rounded-md bg-[#122026] text-[#00ff99] border border-[#0b3b35]">JavaScript</span>
-              </div>
-
-              <p class="text-gray-300 text-sm leading-relaxed mb-4">
-                A fictional takoyaki restaurant website built with Bootstrap. Features a menu, about section, and contact form with a modern, responsive design.
-              </p>
-            </div>
-          </article>
-      
-          <!-- Siquijor Wonders (Card 4) -->
-          <article data-aos="flip-left" class="bg-[#0b1220] rounded-2xl overflow-hidden shadow-lg border border-[#1f2b33]">
-            <div class="relative">
-              <img src="img/projects/siquijorWonders.jpg" alt="James Polymers screenshot" class="w-full h-48 object-cover">
-              <a href="https://github.com/ArjoshCruz/SiquijorWonders?tab=readme-ov-file" class="absolute right-3 bottom-3 bg-[#00ffff] text-[#0a0f1c] font-semibold px-3 py-1 rounded-lg shadow hover:scale-105 transition transform">
-                View Source Code
-              </a>
-            </div>
-
-            <div class="p-5">
-              <div class="flex items-center justify-between gap-4 mb-3">
-                <h3 class="text-xl font-bold text-white">Siquijor Wonders</h3>
-                <a href="https://arjoshcruz.github.io/SiquijorWonders/" target="_blank" class="inline-flex items-center gap-2 bg-transparent border border-[#00ffff] text-[#00ffff] px-3 py-1 rounded-lg hover:bg-[#00ffff] hover:text-[#0a0f1c] transition">
-                  Live Demo
-                  <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 3h7v7m0 0L10 21l-7-7 11-11z"/></svg>
-                </a>
-              </div>
-
-              <div class="flex flex-wrap gap-2 mb-3">
-                <span class="text-sm px-2 py-1 rounded-md bg-[#122026] text-[#00ffff] border border-[#0b3b35]">HTML</span>
-                <span class="text-sm px-2 py-1 rounded-md bg-[#122026] text-[#00ffff] border border-[#0b3b35]">CSS</span>
-                <span class="text-sm px-2 py-1 rounded-md bg-[#122026] text-[#00ffff] border border-[#0b3b35]">Bootstrap</span>
-
-              </div>
-
-              <p class="text-gray-300 text-sm leading-relaxed mb-4">
-                A bootstrap made tourism website for Siquijor Island. Showcasing tourist spots, accommodations, and activities with a vibrant, user-friendly design.
-              </p>
-            </div>
-          </article>
+        <!-- Add Project Button (Admin Only) -->
+        <div id="adminProjectControls" class="<?php echo ($_SESSION['user']['role'] === 'admin') ? '' : 'hidden'; ?> mb-8">
+          <button onclick="openAddProjectModal()" class="px-6 py-3 bg-[#00ff99] text-black font-bold rounded-lg hover:bg-[#00e68a] transition">
+            + Add Project
+          </button>
         </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8" id="projectsContainer"></div>
       </div>
     </section>
 
@@ -811,88 +620,135 @@ if (!isset($_SESSION['user'])) {
 
         <h3 data-aos="fade-up" class="text-4xl my-5 text-[#00ff99] bold">Certifications:</h3>
         <!-- Grid -->
-        <div class="mb-4 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="mb-4 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="certificationsContainer">
+          
+        </div>
 
-          <!-- Card 1 -->
-          <div data-aos="fade-left" class="p-6 bg-[#0d1b2a]/60 backdrop-blur-md border border-white/10 rounded-2xl shadow-lg">
-            <h3 class="text-2xl font-semibold text-white">Introduction to Front-End Development</h3>
-            <p class="text-gray-300 mt-2 underline"><a target="_blank" href="https://www.coursera.org/account/accomplishments/verify/1N4V4OWCPZGZ?utm_source=link&utm_medium=certificate&utm_content=cert_image&utm_campaign=sharing_cta&utm_product=course">Show Credentials</a></p>
-            <p class="text-gray-300 mt-2">Meta</p>
-            <p class="text-gray-400 text-sm mt-1">Issued: 2024</p>
-          </div>
-
-          <!-- Card 2 -->
-          <div data-aos="fade-left" class="p-6 bg-[#0d1b2a]/60 backdrop-blur-md border border-white/10 rounded-2xl shadow-lg">
-            <h3 class="text-2xl font-semibold text-white">Programming with JavaScript</h3>
-            <p class="text-gray-300 mt-2 underline"><a target="_blank"  href="https://www.coursera.org/account/accomplishments/verify/1N4V4OWCPZGZ?utm_source=link&utm_medium=certificate&utm_content=cert_image&utm_campaign=sharing_cta&utm_product=course">Show Credentials</a></p>
-            <p class="text-gray-300 mt-2">Meta</p>
-            <p class="text-gray-400 text-sm mt-1">Issued: 2025</p>
-          </div>
-
-          <!-- Card 3 -->
-          <div data-aos="fade-left" class="p-6 bg-[#0d1b2a]/60 backdrop-blur-md border border-white/10 rounded-2xl shadow-lg">
-            <h3 class="text-2xl font-semibold text-white">HTML, CSS, and Javascript for Web Developers</h3>
-            <p class="text-gray-300 mt-2 underline"><a target="_blank"  href="https://www.coursera.org/account/accomplishments/verify/A9W4T32L5LUK">Show Credentials</a></p>
-            <p class="text-gray-300 mt-2">John Hopkins University</p>
-            <p class="text-gray-400 text-sm mt-1">Issued: 2024</p>
-          </div>
-
-          <!-- Card 4 -->
-          <div data-aos="fade-left" class="p-6 bg-[#0d1b2a]/60 backdrop-blur-md border border-white/10 rounded-2xl shadow-lg">
-            <h3 class="text-2xl font-semibold text-white">Introduction to CSS3</h3>
-            <p class="text-gray-300 mt-2 underline"><a target="_blank"  href="https://www.coursera.org/account/accomplishments/verify/SULNW47ATGNA">Show Credentials</a></p>
-            <p class="text-gray-300 mt-2">John Hopkins University</p>
-            <p class="text-gray-400 text-sm mt-1">Issued: 2024</p>
-          </div>
-
-          <!-- Card 5 -->
-          <div data-aos="fade-left" class="p-6 bg-[#0d1b2a]/60 backdrop-blur-md border border-white/10 rounded-2xl shadow-lg">
-            <h3 class="text-2xl font-semibold text-white">Introduction to Javascript and Ajax: Building Web Apps</h3>
-            <p class="text-gray-300 mt-2 underline"><a target="_blank"  href="https://www.coursera.org/account/accomplishments/verify/9R5Z7ZFWVZM6">Show Credentials</a></p>
-            <p class="text-gray-300 mt-2">John Hopkins University</p>
-            <p class="text-gray-400 text-sm mt-1">Issued: 2024</p>
-          </div>
-
-          <!-- Card 6 -->
-          <div data-aos="fade-left" class="p-6 bg-[#0d1b2a]/60 backdrop-blur-md border border-white/10 rounded-2xl shadow-lg">
-            <h3 class="text-2xl font-semibold text-white">Coding the Static Restaurant Site</h3>
-            <p class="text-gray-300 mt-2 underline"><a target="_blank"  href="https://www.coursera.org/account/accomplishments/records/45SWMWZFVCGP">Show Credentials</a></p>
-            <p class="text-gray-300 mt-2">John Hopkins University</p>
-            <p class="text-gray-400 text-sm mt-1">Issued: 2024</p>
-          </div>
-
+        <!-- Add Certification Button (Admin Only) -->
+        <div id="adminCertControls" class="<?php echo ($_SESSION['user']['role'] === 'admin') ? '' : 'hidden'; ?> mt-8">
+          <button onclick="openAddCertModal()" class="px-6 py-3 bg-[#00ff99] text-black font-bold rounded-lg hover:bg-[#00e68a] transition">
+            + Add Certification
+          </button>
         </div>
 
       </div>
     </section>
 
-    <!-- Edit Certification Modal -->
-      <div id="editCertModal" class="fixed inset-0 bg-black/50 hidden items-center justify-center">
-        <div class="bg-[#0d1b2a] p-6 rounded-xl w-96">
-          <h3 class="text-white text-2xl mb-4">Edit Certification</h3>
-          <input type="hidden" id="certId">
+    <!-- Add/Edit Certification Modal -->
+    <div id="certModal" class="fixed inset-0 bg-black/50 hidden items-center justify-center z-50">
+      <div class="bg-[#0d1b2a] p-6 rounded-xl w-96 max-h-screen overflow-y-auto">
+        <h3 class="text-white text-2xl mb-4" id="modalTitle">Add Certification</h3>
+        <form id="certForm" onsubmit="handleCertSubmit(event)">
+          <input type="hidden" id="certId" name="id">
+          
           <div class="mb-3">
-            <label class="text-gray-300">Title</label>
-            <input type="text" id="certTitle" class="w-full p-2 rounded text-black">
+            <label class="text-gray-300 block mb-1">Title *</label>
+            <input type="text" id="certTitle" name="title" class="w-full p-2 rounded text-black" required>
           </div>
+          
           <div class="mb-3">
-            <label class="text-gray-300">Institution</label>
-            <input type="text" id="certInstitution" class="w-full p-2 rounded text-black">
+            <label class="text-gray-300 block mb-1">Institution *</label>
+            <input type="text" id="certInstitution" name="institution" class="w-full p-2 rounded text-black" required>
           </div>
+          
           <div class="mb-3">
-            <label class="text-gray-300">Issue Year</label>
-            <input type="number" id="certYear" class="w-full p-2 rounded text-black">
+            <label class="text-gray-300 block mb-1">Issue Year *</label>
+            <input type="number" id="certYear" name="issue_year" class="w-full p-2 rounded text-black" min="2000" max="2100" required>
           </div>
+          
           <div class="mb-3">
-            <label class="text-gray-300">Credential URL</label>
-            <input type="url" id="certUrl" class="w-full p-2 rounded text-black">
+            <label class="text-gray-300 block mb-1">Credential URL</label>
+            <input type="url" id="certUrl" name="credential_url" class="w-full p-2 rounded text-black">
           </div>
+          
           <div class="flex justify-end gap-2 mt-4">
-            <button onclick="closeModal()" class="px-4 py-2 bg-gray-500 text-white rounded">Cancel</button>
-            <button onclick="saveCert()" class="px-4 py-2 bg-[#00ff99] text-black rounded">Save</button>
+            <button type="button" onclick="closeCertModal()" class="px-4 py-2 bg-gray-500 text-white rounded hover:bg-gray-600">Cancel</button>
+            <button type="submit" class="px-4 py-2 bg-[#00ff99] text-black rounded hover:bg-[#00e68a] font-bold">Save</button>
           </div>
-        </div>
+        </form>
       </div>
+    </div>
+
+    <!-- Projects Modal -->
+    <div id="projectModal" class="fixed inset-0 bg-black/50 hidden items-center justify-center z-50">
+      <div class="bg-[#0d1b2a] p-6 rounded-xl w-96 max-h-screen overflow-y-auto">
+        <h3 class="text-white text-2xl mb-4" id="projectModalTitle">Add Project</h3>
+        <form id="projectForm" onsubmit="handleProjectSubmit(event)">
+          <input type="hidden" id="projectId" name="id">
+          
+          <div class="mb-3">
+            <label class="text-gray-300 block mb-1">Title *</label>
+            <input type="text" id="projectTitle" name="title" class="w-full p-2 rounded text-black" required>
+          </div>
+          
+          <div class="mb-3">
+            <label class="text-gray-300 block mb-1">Description *</label>
+            <textarea id="projectDescription" name="description" class="w-full p-2 rounded text-black" rows="3" required></textarea>
+          </div>
+          
+          <div class="mb-3">
+            <label class="text-gray-300 block mb-1">Image URL</label>
+            <input type="url" id="projectImage" name="image_url" class="w-full p-2 rounded text-black">
+          </div>
+          
+          <div class="mb-3">
+            <label class="text-gray-300 block mb-1">Live Demo URL</label>
+            <input type="url" id="projectDemo" name="live_demo_url" class="w-full p-2 rounded text-black">
+          </div>
+          
+          <div class="mb-3">
+            <label class="text-gray-300 block mb-1">Source Code URL</label>
+            <input type="url" id="projectSource" name="source_code_url" class="w-full p-2 rounded text-black">
+          </div>
+          
+          <div class="mb-3">
+            <label class="text-gray-300 block mb-1">Technologies (comma-separated)</label>
+            <input type="text" id="projectTech" name="technologies" class="w-full p-2 rounded text-black" placeholder="HTML, CSS, JavaScript">
+          </div>
+          
+          <div class="flex justify-end gap-2 mt-4">
+            <button type="button" onclick="closeProjectModal()" class="px-4 py-2 bg-gray-500 text-white rounded hover:bg-gray-600">Cancel</button>
+            <button type="submit" class="px-4 py-2 bg-[#00ff99] text-black rounded hover:bg-[#00e68a] font-bold">Save</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Skills Modal -->
+    <div id="skillModal" class="fixed inset-0 bg-black/50 hidden items-center justify-center z-50">
+      <div class="bg-[#0d1b2a] p-6 rounded-xl w-96 max-h-screen overflow-y-auto">
+        <h3 class="text-white text-2xl mb-4" id="skillModalTitle">Add Skill</h3>
+        <form id="skillForm" onsubmit="handleSkillSubmit(event)">
+          <input type="hidden" id="skillId" name="id">
+          
+          <div class="mb-3">
+            <label class="text-gray-300 block mb-1">Category *</label>
+            <select id="skillCategory" name="category" class="w-full p-2 rounded text-black" required>
+              <option value="">Select Category</option>
+              <option value="Front End">Front End</option>
+              <option value="Styling & Design">Styling & Design</option>
+              <option value="Back End">Back End</option>
+              <option value="Others">Others</option>
+            </select>
+          </div>
+          
+          <div class="mb-3">
+            <label class="text-gray-300 block mb-1">Skill Name *</label>
+            <input type="text" id="skillName" name="skill_name" class="w-full p-2 rounded text-black" required>
+          </div>
+          
+          <div class="mb-3">
+            <label class="text-gray-300 block mb-1">Proficiency Level (1-10) *</label>
+            <input type="number" id="skillProficiency" name="proficiency" class="w-full p-2 rounded text-black" min="1" max="10" required>
+          </div>
+          
+          <div class="flex justify-end gap-2 mt-4">
+            <button type="button" onclick="closeSkillModal()" class="px-4 py-2 bg-gray-500 text-white rounded hover:bg-gray-600">Cancel</button>
+            <button type="submit" class="px-4 py-2 bg-[#00ff99] text-black rounded hover:bg-[#00e68a] font-bold">Save</button>
+          </div>
+        </form>
+      </div>
+    </div>
 
     <!-- -------------------------------------- -->
     <!-- Life Motto -->
@@ -1126,6 +982,7 @@ if (!isset($_SESSION['user'])) {
     <!-- Typing script -->
     <script src="https://cdn.jsdelivr.net/npm/typeit@8.7.1/dist/index.umd.min.js"></script>
     <script src="js/main.js"></script>
+    <script src="js/api.js"></script>
     <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
     <script>
       AOS.init();

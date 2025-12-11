@@ -1,6 +1,5 @@
 <?php
 session_start();
-
 header('Content-Type: application/json');
 
 // PDO connection
@@ -19,10 +18,10 @@ try {
     exit;
 }
 
-// Action
+// Get action
 $action = $_POST['action'] ?? '';
 
-// Login User
+// --- Login action ---
 if ($action === 'login') {
     $username = trim($_POST['username']);
     $password = trim($_POST['password']);
@@ -43,10 +42,23 @@ if ($action === 'login') {
             "message" => "Invalid username or password."
         ]);
     }
-
     exit;
 }
 
+// --- Fetch About Me content ---
+if ($action === 'fetch_about') {
+    $stmt = $pdo->query("SELECT * FROM about_me ORDER BY id DESC LIMIT 1");
+    $about = $stmt->fetch();
 
+    if ($about) {
+        echo json_encode(['success' => true, 'data' => $about]);
+    } else {
+        echo json_encode(['success' => false, 'message' => 'No content found']);
+    }
+    exit;
+}
 
+// If no action matched
+echo json_encode(['success' => false, 'message' => 'Invalid action']);
+exit;
 ?>
